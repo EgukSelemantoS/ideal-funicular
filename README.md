@@ -3,4 +3,4 @@ DRIVING LICENCE C
 
 ![QR code](driver-license-c-qr.png)
 
-![New York City Police Department shoulder patch](nypd-shoulder-patch.png)
+
